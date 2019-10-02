@@ -1,6 +1,19 @@
 # TimeTracker Wiki Page
 
+Waktu is going away. Toggl exists, but I want to use this as an opportunity to learn to make a basic web app (a "Hello World. What time is it?" if you will)
+
 ## Project Goals
+
+## Learning Objectives
+
+* Introduction to GitHub
+  * In dealing with the DAQmx Python API last Tech Week, I found that NI had published the API online via [GitHub](https://github.com/ni/nidaqmx-python). While I didn't have to deal with it more than learning to download something, the paradigm is something worth knowing as MCAS moves more code into the AzDO monolith.
+* Basics of JavaScript
+  * While it may just be another coding language, I've seen it, but never used it. I'd like to add it to my list of things I can say I've worked with, even if it is just for a short period of time.
+* Web page design
+  * Last time I touched working with a web page was about two decades ago.
+* Update my working knowledge for NI
+  * There is an update to the VeriStand database viewer going on at NI. They're using JavaScript and creating a stand alone web app instead of using C/C++/C# or even Python.
 
 ## Status
 
@@ -8,3 +21,15 @@
 
 ## Failures
 
+Summary:
+
+
+
+
+Be able to set up time items for projects
+Select which project I am currently working on and store the time
+Save time data
+Get a list of projects and times spend on them at the end of the week
+Please see this project's Wiki section for more information: Wiki Link
+
+And yes, at the end, I may go back to using Toggl, but I want to give this a learning shot first.
