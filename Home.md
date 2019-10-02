@@ -4,10 +4,17 @@ Waktu is going away. Toggl exists, but I want to use this as an opportunity to l
 
 ## Project Goals
 
+### Basic Goals
 * Be able to set up (and store) projects I could charge time against
 * Select which project I am currently working on and store the time
 * Save time data
 * Get a report upon request
+
+### Pie-in-the-Sky Goals
+_These are things I would make this project more awesome, but are not necessary_
+* Some nice formatting with (or without) CSS
+* Toast in the menu bar for easy access
+* Usable from my phone
 
 ## Learning Objectives
 
