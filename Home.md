@@ -28,6 +28,8 @@ _These are things I would make this project more awesome, but are not necessary_
   * There is an update to the VeriStand database viewer going on at NI. They're using JavaScript and creating a stand alone web app instead of using C/C++/C# or even Python.
 
 ## Status
+* Able to create category entries, display and save in localStorage.
+* Able to create project entries, show them to user, and save them in localStorage.
 
 ## Lessons Learned
 
