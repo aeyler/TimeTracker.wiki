@@ -1,8 +1,10 @@
 Current Work Item List
-* Enable project selection via dropdowns
-* Enable **Start** to begin begin a time.
+
 
 Work List Items Completed
+* Create list of project items to put into dropdown
+* Enable project selection via dropdowns
+* Enable **Start** to begin begin a time.
 * "Stringify" projectList
 * Save data to local storage
 * Create initial project-definition page - And store values.
