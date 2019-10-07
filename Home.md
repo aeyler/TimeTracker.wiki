@@ -34,6 +34,8 @@ _These are things I would make this project more awesome, but are not necessary_
 ### HTML + JavaScript
 * Much like Python, if you try referencing an HTML tag's id prior to it being declared, errors occur.
   * Include your scripts at the bottom if you want them to run as things just get loaded.
+* GitHub itself doesn't have the nicest user experience around code changes. Basically, I ended up dragging in new files to overwrite old ones (a new index.html --over-> old index.html). But then diffing the files would show that *every* line changed!
+  * Now trying GitHub desktop app.
 
 ## Failures
 
