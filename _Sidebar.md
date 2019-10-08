@@ -1,7 +1,10 @@
 Current Work Item List
-
+* Group time data for summary
+* Create week's worth of time entries
+* Group time data for week
 
 Work List Items Completed
+* Show "today" time data
 * Create list of project items to put into dropdown
 * Enable project selection via dropdowns
 * Enable **Start** to begin begin a time.
