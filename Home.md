@@ -38,8 +38,12 @@ _These are things I would make this project more awesome, but are not necessary_
 ### HTML + JavaScript
 * Much like Python, if you try referencing an HTML tag's id prior to it being declared, errors occur.
   * Include your scripts at the bottom if you want them to run as things just get loaded.
+
+### GitHub
 * GitHub itself doesn't have the nicest user experience around code changes. Basically, I ended up dragging in new files to overwrite old ones (a new index.html --over-> old index.html). But then diffing the files would show that *every* line changed!
   * Now trying GitHub desktop app.
+    * And it has worked out very nicely :)
+* Git/GitHub usage much different from P4. With P4, in a dev branch, you did a variety of changes, did some testing, and submitted to a dev branch, then integrated back into the main trunk. Git/GitHub makes creating a dev branch drop-dead easy and really makes you focus on minor changes to the whole, committing those changes, and continue working. Mental shift.
 
 ## Failures
 
