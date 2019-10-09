@@ -1,13 +1,14 @@
 Current Work Item List
+* Merge pages under tabs
+* Testing in viable framework
+
+Work List Items Completed
+* File renames (to make life easier later)
 * Display current data on page load
   * projects
   * categories
   * time entries
   * time calculations (already done, yes?)
-* Code cleanup (prep for single page usage?)
-* Testing in viable framework
-
-Work List Items Completed
 * Creating test data
 * Group time data for summary
 * Create week's worth of time entries
