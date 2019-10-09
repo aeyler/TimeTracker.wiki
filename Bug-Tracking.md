@@ -8,6 +8,7 @@ _Bugs to track either due to severity, for future reference, or unsolved_
   * previous days, midnight...see above.
 * Tab Page - Data not currently filling in for pages
   * probably due to having removed the "on page load" function calls in switching to single page.
+* Time Entry - Should switch the time entry items back to being a form (I recall changing this during debugging)
 
 # Fixed Bugs
 _Not an exhaustive list as many were fixed during normal development_
