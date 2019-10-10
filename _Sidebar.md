@@ -1,13 +1,15 @@
 Current Work Item List
 * Code Cleanup
-  * Remove/hide debug info
-  * Display NI data on test page
-  * Combine Projects and Category pages
-  * Remove duplicate removeRow functions (and move to utilities)
   * Maybe remove duplicate remove single row utilities (for user removal of items) ?
+  * Reset time entry items back to defaults
 * Testing in viable framework
 
 Work List Items Completed
+* Code Cleanup
+  * Combine Projects and Category pages
+  * Remove duplicate removeRow functions (and move to utilities)
+  * Remove/hide debug info
+  * Display NI data on test page
 * Merge pages under tabs
 * File renames (to make life easier later)
 * Display current data on page load
