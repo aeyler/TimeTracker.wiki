@@ -1,8 +1,14 @@
 Current Work Item List
-* Adding some basic help
-* Testing in viable framework
+* General testing (to see if/what I can add to bugs/known issues)
+* Update project documentation
+  * lessons learned
+  * coding issues
+  * storage gaps
+  * etc.
+* Brief "why did I do this and what did I hope to achieve" PowerPoint presentation by noon.
 
 Work List Items Completed
+* Adding some basic help
 * Code Cleanup
   * Reset time entry items back to defaults
   * Combine Projects and Category pages
