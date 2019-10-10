@@ -4,10 +4,11 @@ _Bugs to track either due to severity, for future reference, or unsolved_
 * Forms - If you are using forms, you can add a "focus" event at the end to re-focus back to the initial entry item.
 * Time Calc - During daily time calcs, I default to use a "final" time entry set to midnight. While this should be fine with "<none>" as last time entry, it could be weird if not.
 * Time Entry - Should switch the time entry items back to being a form (I recall changing this during debugging)
-* Time Entry - Should require project **and** category
 
 # Fixed Bugs
 _Not an exhaustive list as many were fixed during normal development_
+* Time Entry - Should require project **and** category
+* Time Entry - "<none>" didn't play well with html. Switch to "[none]"
 * Time Entry - If no description entered, should not collapse column.
 * Time Calc - If you are on the same day and not "<none>" is entered, I should select **now** instead of midnight.
   * previous days, midnight...see above.
