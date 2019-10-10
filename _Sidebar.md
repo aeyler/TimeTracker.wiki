@@ -1,11 +1,10 @@
 Current Work Item List
-* Code Cleanup
-  * Maybe remove duplicate remove single row utilities (for user removal of items) ?
-  * Reset time entry items back to defaults
+* Adding some basic help
 * Testing in viable framework
 
 Work List Items Completed
 * Code Cleanup
+  * Reset time entry items back to defaults
   * Combine Projects and Category pages
   * Remove duplicate removeRow functions (and move to utilities)
   * Remove/hide debug info
