@@ -1,5 +1,8 @@
 # TimeTracker Wiki Page
 
+### Statement of Purpose
+_At the end of the week, I would like to have an application I can use to enter my daily activities and that will be able to sum up my work week for entry into my time sheet at NI._
+
 ### The What and Why
 * ☹️ Waktu is going away and I liked it.
 * 😕 Toggl exists (and is the suggested replacement). I've tried it but it doesn't overly wow me.
@@ -7,9 +10,6 @@
 * 💡 _So..._ Let's use this as an opportunity to learn to make a basic web app (a "Hello World. What time is it?" if you will)
 
 ## Project Goals
-
-### Statement of Purpose
-_At the end of the week, I would like to have an application I can use to enter my daily activities and that will be able to sum up my work week for entry into my time sheet at NI._
 
 ### Basic Goals
 * ✅ Be able to set up (and store) projects I could charge time against.
