@@ -80,5 +80,12 @@ _These are things I would make this project more awesome, but are not necessary_
   * What dev environment?
   * Which language? Do you need to learn the basics of GitHub, JavaScript, HTML, Console debugging on Chrome, etc.?
 
-## Failures
+### Tech Week projects can help your child
+* Repl.it is based off GitHub
+  * Weird side note: My son is in a programming class and has a project in Java. One way he could do the work is using a web app called Repl.it. In attempting to help him get set up, I learned it is based out of GitHub and has very similar features (and probably uses GitHub on the back end to store user files)
+* While his project is in Java, the similarities are enough that I was able to get a "Hello World!" program running for him based off the homework so he could begin working.
 
+## Failures
+Interestingly, I didn't really have any major failures or setbacks.
+There were a few things I tried that didn't work, but I found workarounds (Ex: Help popup).
+And there were things I didn't get to, but I'd not call those failures.
