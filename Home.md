@@ -35,15 +35,41 @@ _These are things I would make this project more awesome, but are not necessary_
 
 ## Lessons Learned
 
+### Time up front is your _Friend_!
+* GitHub setup. Basic JavaScript intro & How-to video. Basic "what do I want" project spec. Wireframes if you've got UI.
+  * All told, I spent about **16 hours** last week (and weekend) prior to _starting_ this project.
+  * If I had not put that work in, I would be scrambling for basic functionality right up to show-and-tell instead having reached all my basic milestones yesterday and had time to do documenting this morning.
+
 ### HTML + JavaScript
 * Much like Python, if you try referencing an HTML tag's id prior to it being declared, errors occur.
   * Include your scripts at the bottom if you want them to run as things just get loaded.
+* If you have two functions with the same name declared, JS will just pick one (I'm sure there is some arbitrary assignment). This really bit me attempting to deal with a cut & paste error over row removal.
+* **Undeclared variables** are not a _compile time_ error, they're a _runtime_ error that you may or may not catch easily :/
+* In JS, there are many, many ways to do things.
+  * There are also many ways to do things without actually learning what you're doing with the power of _cut-and-paste_
+* Everything is on _The Google_.
+  * Yea, I ended up closing multiple instances of Chrome with dozens of tabs each as I implemented this project.
+  * Witch brings us to...
+* Tutorials and "how-to" videos are great for getting started.
+  * Once you've done that, unless you need very specific help in learning a particular piece, you can search up most of it online.
 
 ### GitHub
 * GitHub itself doesn't have the nicest user experience around code changes. Basically, I ended up dragging in new files to overwrite old ones (a new index.html --over-> old index.html). But then diffing the files would show that *every* line changed!
   * Now trying GitHub desktop app.
     * And it has worked out very nicely :)
 * Git/GitHub usage much different from P4. With P4, in a dev branch, you did a variety of changes, did some testing, and submitted to a dev branch, then integrated back into the main trunk. Git/GitHub makes creating a dev branch drop-dead easy and really makes you focus on minor changes to the whole, committing those changes, and continue working. Mental shift.
+* GitHub really makes taking your work home with you easier...I spent more time this past week coding at home for this project than I have in quite a while.
+
+### Where Did the Time Go? UX Edition
+* Basic UI is easy. Good, thoughtful, interactive and user friend UX is not.
+  * Waktu looks basic but has a lot of features that have to interact. It does them...viably.
+  * Toggl is pretty slick with the UI and the UX isn't that bad either.
+  * Developing it yourself can take 1) hours of planing and 2) many, many more hours of coding up minute things. My attempts at popup help are a good example.
+
+### Where Did the Time Go? Tools Edition
+* I want to do project X. Sure, that sounds easy.
+  * What dev environment?
+  * Which language? Do you need to learn the basics of GitHub, JavaScript, HTML, Console debugging on Chrome, etc.?
 
 ## Failures
 
