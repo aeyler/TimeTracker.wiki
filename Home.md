@@ -1,21 +1,26 @@
 # TimeTracker Wiki Page
 
 ### The What and Why
-☹️ Waktu is going away and I liked it.
-😕 Toggl exists (and is the suggested replacement). I've tried it but it doesn't overly wow me.
-❓  Did you know that NI has projects under way that use JavaScript with frameworks like Electron to create a desktop apps for customers? I found this out only recently and it made me re-think what NI does from a coding standpoint.
-💡 _So..._ Let's use this as an opportunity to learn to make a basic web app (a "Hello World. What time is it?" if you will)
+* ☹️ Waktu is going away and I liked it.
+* 😕 Toggl exists (and is the suggested replacement). I've tried it but it doesn't overly wow me.
+* ❓  Did you know that NI has projects under way that use JavaScript with frameworks like Electron to create a desktop apps for customers? I found this out only recently and it made me re-think what NI does from a coding standpoint.
+* 💡 _So..._ Let's use this as an opportunity to learn to make a basic web app (a "Hello World. What time is it?" if you will)
 
 ## Project Goals
 
+### Statement of Purpose
+_At the end of the week, I would like to have an application I can use to enter my daily activities and that will be able to sum up my work week for entry into my time sheet at NI._
+
 ### Basic Goals
-* ✅ Be able to set up (and store) projects I could charge time against
-* ✅ Select which project I am currently working on and store the time
-* ✅ Save time data
-* ✅ Get a report upon request
+* Be able to set up (and store) projects I could charge time against. Status: ✅
+* Select which project I am currently working on and store the time. Status: ✅
+* Save my time entries such that I can get a weekly report upon request. Status: ✅
+* Have this data saved in such a way as I can close the app and access it again upon re-opening. Status: ✅
 
 ### Pie-in-the-Sky Goals
 _These are things I would make this project more awesome, but are not necessary_
+* ❌ Ability to edit time entries (such as changing time on an entry)
+  * This is a feature I still want, but didn't have time really begin looking into it.
 * ✅/⚠️ Some nice formatting with (or without) CSS
   * Nice is relative, I guess. I was able to spend a bit of time doing some layout and the w3.css from w3schools helped with the overall look & feel.
   * While I would love some slick controls & animations, that is a selling point, not a usability feature.
