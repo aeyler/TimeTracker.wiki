@@ -1,7 +1,8 @@
 Current Work Item List
-* Brief "why did I do this and what did I hope to achieve" PowerPoint presentation by noon.
+* Prep for & give at-my-desk presentation to co-workers.
 
 Work List Items Completed
+* Nixed: PowerPoint presentation - I'm at my desk, not in front of an audience.
 * Update project documentation
   * lessons learned
   * coding issues
