@@ -1,6 +1,10 @@
 # TimeTracker Wiki Page
 
-Waktu is going away. Toggl exists, but I want to use this as an opportunity to learn to make a basic web app (a "Hello World. What time is it?" if you will)
+### The What and Why
+☹️ Waktu is going away and I liked it.
+😕 Toggl exists (and is the suggested replacement). I've tried it but it doesn't overly wow me.
+❓  Did you know that NI has projects under way that use JavaScript with frameworks like Electron to create a desktop apps for customers? I found this out only recently and it made me re-think what NI does from a coding standpoint.
+💡 _So..._ Let's use this as an opportunity to learn to make a basic web app (a "Hello World. What time is it?" if you will)
 
 ## Project Goals
 
