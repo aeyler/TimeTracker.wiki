@@ -12,10 +12,10 @@
 _At the end of the week, I would like to have an application I can use to enter my daily activities and that will be able to sum up my work week for entry into my time sheet at NI._
 
 ### Basic Goals
-* Be able to set up (and store) projects I could charge time against. Status: ✅
-* Select which project I am currently working on and store the time. Status: ✅
-* Save my time entries such that I can get a weekly report upon request. Status: ✅
-* Have this data saved in such a way as I can close the app and access it again upon re-opening. Status: ✅
+* ✅ Be able to set up (and store) projects I could charge time against.
+* ✅ Select which project I am currently working on and store the time.
+* ✅ Save my time entries such that I can get a weekly report upon request.
+* ✅ Have this data saved in such a way as I can close the app and access it again upon re-opening.
 
 ### Pie-in-the-Sky Goals
 _These are things I would make this project more awesome, but are not necessary_
@@ -31,13 +31,13 @@ _These are things I would make this project more awesome, but are not necessary_
 
 ## Learning Objectives
 
-* Introduction to GitHub
+* ✅ Introduction to GitHub (by no means "master")
   * In dealing with the DAQmx Python API last Tech Week, I found that NI had published the API online via [GitHub](https://github.com/ni/nidaqmx-python). While I didn't have to deal with it more than learning to download something, the paradigm is something worth knowing as MCAS moves more code into the AzDO monolith.
-* Basics of JavaScript
+* ✅ Basics of JavaScript
   * While it may just be another coding language, I've seen it, but never used it. I'd like to add it to my list of things I can say I've worked with, even if it is just for a short period of time.
-* Web page design
+* ✅ Web page creation ("design" may be a bit far)
   * Last time I touched working with a web page was about two decades ago.
-* Update my working knowledge for NI
+* ✅ Update my working knowledge for NI
   * There is an update to the VeriStand database viewer going on at NI. They're using JavaScript and creating a stand alone web app instead of using C/C++/C# or even Python.
 
 ## Lessons Learned
