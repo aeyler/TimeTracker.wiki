@@ -3,7 +3,7 @@ _Bugs to track either due to severity, for future reference, or unsolved_
 
 * Help/Docs - I attempted to use an icon and a fade-in popup...but it didn't work and it's later on Thursday. Therefore, ditching that for now, but it would be cool to add it in the future.
 * Time Calc - During daily time calcs, I default to use a "final" time entry set to midnight. While this should be fine with "<none>" as last time entry, it could be weird if not.
-* Project & Category - [none] item should be undeletable
+* Project & Category - [none] item should be always available and undeletable
 
 # Fixed Bugs
 _Not an exhaustive list as many were fixed during normal development_
