@@ -4,6 +4,7 @@ _What I'd like to see added in the future_
 * Sync data between devices - I'd like to use this on my phone as well, but need the storage to be cross platform.
   * I'm thinking this is because it's localStorage instead of storage on some server connected with a user.
   * Unsure how to add that functionality at this time.
+* Offline storage - Considering how delicate my storage currently is, I'd like a way to get a "hard copy" as it were into a file that I can always put back up in case of "oops..."
 * Desktop toast!
   * I liked waktu's toast and toggl's toask is okay. I need to match my rivals!!! 🤣 
 * Allow editing of time entries (change time...not project) and update
