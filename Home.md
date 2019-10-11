@@ -59,6 +59,8 @@ _These are things I would make this project more awesome, but are not necessary_
   * Witch brings us to...
 * Tutorials and "how-to" videos are great for getting started.
   * Once you've done that, unless you need very specific help in learning a particular piece, you can search up most of it online.
+* Debugging JS is not easy!
+  * Some tools can help, such as the Developer Tools (F12) in Chrome. However, even they can be a bit of an overload
 
 ### GitHub
 * GitHub itself doesn't have the nicest user experience around code changes. Basically, I ended up dragging in new files to overwrite old ones (a new index.html --over-> old index.html). But then diffing the files would show that *every* line changed!
